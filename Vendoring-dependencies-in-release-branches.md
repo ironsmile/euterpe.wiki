@@ -54,12 +54,10 @@ git commit -m "Update a single vendored packages"
 
 ## Building from a release branch
 
-In order to use the vendored packages while building an release branch, make sure that your `GO15VENDOREXPERIMENT` is set to 1. Our `Makefile` in the release branches exports this variable before building, so if you just do
-
 ```bash
 cd $GOPATH/src/github.com/ironsmile/httpms
-git co relase/1
-make
+git checkout relase/1
+cd tools && ./build
 ```
 
-you will get httpms built with the vendored dependencies.
+you will get httpms built with the vendored dependencies. The output would be a tar.gz file in the `dist/` directory. It contains the HTTPMS binary itself, installation and uninstallation scripts and all the static files required for proper functioning.
