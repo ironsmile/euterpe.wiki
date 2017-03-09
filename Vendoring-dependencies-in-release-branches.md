@@ -56,7 +56,7 @@ git commit -m "Update a single vendored packages"
 
 ```bash
 cd $GOPATH/src/github.com/ironsmile/httpms
-git checkout relase/1
+git checkout release/1
 cd tools && ./build
 ```
 
