@@ -20,6 +20,8 @@ The JSON can store the following list of directives. Everything else is ignored.
   * **user** (_string_) - authentication username
   * **password** (_string_) - authentication password
 
+* **download_artwork** (_boolean_) - When true, HTTPMS will search Cover Art Archive for album artworks when none is found locally. Anything found will be saved in the HTTPMS database and later used instead of further calls to the archive. By default it is "false".
+
 You are discouraged to touch any of the following directives. But if you really need want to, read the following carefully.
 
 * **log_file** (_string_) - The name of logfile. HTTPMS will store logs in it. It will be truncated on every start. If the given path is relative it will be relative to the config directory.
